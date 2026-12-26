@@ -11,11 +11,10 @@ the trusted host implementation is described in Denote's
 
 ## Install
 
-The plugin needs Denote 1.1.15 or later, which is not released yet, and it is not
-in Denote's built-in catalog yet. Until then, build the archive and load it in
-Denote Development, as described under [Development](#development).
+The plugin is in the built-in catalog of
+[Denote 1.2.0](https://github.com/denote-io/denote/releases/tag/v1.2.0) and later.
 
-Once listed, enable **AI assistant** from **Settings → Plugins** in Denote. Denote
+Enable **AI assistant** from **Settings → Plugins** in Denote. Denote
 downloads the release archive pinned in its catalog, verifies its size and
 SHA-256 digest, and only then loads the plugin in an isolated worker.
 
