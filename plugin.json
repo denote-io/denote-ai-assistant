@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.ai-assistant",
   "name": "AI assistant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ask questions about your notes and review suggested changes, with a local model or your own provider.",
   "publisher": {
     "name": "Denote",
